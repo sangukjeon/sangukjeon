@@ -10,7 +10,6 @@
 우송대학교 (Woosong Univ.) 26학번 · 대전 코디세이 AI 올인원 1기 · 북경이공대학교 여름학기 수료
 
 <a href="mailto:jeonsanguk1217@gmail.com"><img src="https://img.shields.io/badge/Mail-1e3c72?style=for-the-badge&logo=gmail&logoColor=white" alt="Mail" /></a>
-<a href="https://www.codehatch.kr/"><img src="https://img.shields.io/badge/Blog-1e3c72?style=for-the-badge&logo=ghost&logoColor=white" alt="Blog" /></a>
 <a href="https://sangukjeon.github.io/"><img src="https://img.shields.io/badge/Portfolio-1e3c72?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
 
 
