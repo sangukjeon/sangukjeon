@@ -43,7 +43,7 @@
 | **Floe** | AI에게 코드를 맡기는 사람이 끝까지 만들고 · 이해하도록 길을 안내하는 데스크톱 앱 (팀, 본선 발표 담당)<br/>🏆 2026 대전 창업 One 클럽 AI 바이브코딩 아이디어 경진대회 우수상 | [Repo](https://github.com/2026-Codyssey-Final-Proj/Final-Proj) · [Deck](https://2026-codyssey-final-proj.github.io/Floe-open-index/) |
 | **WSU&nbsp;Meal** | 우송대 학식 웹 페이지와, GitHub Actions + Pages로 돌아가는 정적 JSON 학식 API | [Live](https://www.wsumc.team/) · [Web](https://github.com/sangukjeon/wsu-meal) · [API](https://github.com/sangukjeon/wsu-meal-api) |
 
-나머지 프로젝트와 수상 · 이력은 **[포트폴리오](https://sangukjeon.github.io/)** 에서 볼 수 있어요.
+나머지 프로젝트와 수상 · 이력은 [포트폴리오](https://sangukjeon.github.io/)에서 볼 수 있어요.
 
 </div>
 
